@@ -80,7 +80,7 @@ constraint scoring.
 - ArcGIS Pro with ArcPy
 - The Adelaide Hills environmental constraints project open in ArcGIS Pro
 - Required input layers loaded in the active map
-- Input data projected to GDA2020 / MGA Zone 54 (EPSG:7854
+- Input data projected to GDA2020 / MGA Zone 54 (EPSG:7854)
 
 Example:
 
