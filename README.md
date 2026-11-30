@@ -75,6 +75,13 @@ The manual analysis was subsequently recreated using ArcPy. The script
 automates data preparation, buffering, clipping, polygon overlay and
 constraint scoring.
 
+### Requirements
+
+- ArcGIS Pro with ArcPy
+- The Adelaide Hills environmental constraints project open in ArcGIS Pro
+- Required input layers loaded in the active map
+- Input data projected to GDA2020 / MGA Zone 54 (EPSG:7854
+
 Example:
 
 ```python
