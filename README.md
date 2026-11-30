@@ -67,3 +67,31 @@ Key ArcPy tools include:
 - CalculateField
 - CalculateGeometryAttributes
 - SearchCursor
+
+
+## ArcPy automation
+
+The manual analysis was subsequently recreated using ArcPy. The script
+automates data preparation, buffering, clipping, polygon overlay and
+constraint scoring.
+
+Example:
+
+```python
+water_constraint = buffer_and_clip(
+    water_name,
+    water_distance,
+    "Watercourses",
+    study_fc
+)
+
+veg_constraint = buffer_and_clip(
+    veg_name,
+    veg_distance,
+    "NativeVeg",
+    study_fc
+)
+```
+
+The complete script is available in
+`scripts/environmental_constraints.py`.
